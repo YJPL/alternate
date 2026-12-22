@@ -5,7 +5,7 @@ description_markdown: >-
   Custom commands, styling and development notes for alternate.
 author: author
 date: 2020-12-26 12:48:59 +0100
-last_modified_at: "2024-11-13"
+last_modified_at: 2026-12-22
 categories: [Jekyll, tutorial]
 ---
 ## Develop
