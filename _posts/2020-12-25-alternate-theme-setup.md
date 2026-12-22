@@ -12,13 +12,14 @@ categories: [Jekyll, tutorial]
 alternate was initially designed as a portfolio theme for [alternatyves](https://alternatyves.com). You can use this theme to start a regular Jekyll blog and tweak it any way you like.
 
 ## Features
+
 - [x] Image index start page
 - [x] Blog
 - [x] [jekyll-archives](https://github.com/jekyll/jekyll-archives) to build and sort through categories & tags pages
 - [x] RSS/Atom feed
 - [x] SEO tags
 - [x] Microdata markup
-- [x] Jekyll `livereload` + NPM for fast development
+- [x] NPM scripts to automate files compression, and browser reloading
 - [x] Built-in site search (does not work with GitHub Pages)
 
 
