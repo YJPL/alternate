@@ -5757,6 +5757,12 @@ mark {
   background-color: #aaffe3;
 }
 
+/* Image alignment */
+img.tr {
+  display: block;
+  margin-left: auto;
+}
+
 /* Image captions */
 figcaption {
   font-family: serif;
