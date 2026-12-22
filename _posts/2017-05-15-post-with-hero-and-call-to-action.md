@@ -31,8 +31,8 @@ header:
     caption: "[Unsplash](https://unsplash.com)" # Create a header image caption. Support for markdown links.
     class: bg-darken-25 bg-darken-0-ns # Overwrite the themes default header classes on any page. Easily set background overlays for mobile, tablet and desktop.
     cta:
-        text: "Call-to-action" # Create a call-to-action.
-        url: https://www.desiredpersona.com/themes/ # Call-to-action link. URL's starting with 'http' will open in a new tab automatically.
+        text: "Check the templates shop" # Create a call-to-action.
+        url: https://gumroad.com/alternatyves/ # Call-to-action link. URL's starting with 'http' will open in a new tab automatically.
         class: btn btn--secondary # Use any theme button class.
 ```
 
