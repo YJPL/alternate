@@ -1,6 +1,6 @@
 ---
 title: Markdown style sheet
-subtitle: "poor man's styleguide, a frontend styleguide for the pragmatic"
+subtitle: "Markdown frontend styleguide"
 layout: article
 mathjax: true
 header:
@@ -11,7 +11,7 @@ header:
     caption: "Illustration credit: [alternatyves](https://alternatyves.com)" # Create captions with support for markdown urls.
 class:
   - bg-near-white
-last_modified_at: "2026-06-14"
+last_modified_at: "2026-12-22"
 categories:
  - technical
 tags:
@@ -210,7 +210,3 @@ Monospace Text wrapped in "pre" tags:
 | Division 1     | Division 2     | Division 3     |
 
 * * *
-
-# Media and Form Elements
-
-The remaining sections contain elements that cannot be represented in markdown. Please consult [the HTML version](https://github.com/bryanbraun/poor-mans-styleguide/blob/gh-pages/index.html), to see these elements.
