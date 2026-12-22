@@ -5801,6 +5801,16 @@ blockquote cite {
   text-transform: uppercase;
 }
 
+/* Checklists */
+
+.task-list {
+  list-style-type: none;
+}
+
+.task-list-item-checkbox {
+  margin-right: 10px;
+}
+
 /* Footnotes */
 .footnotes {
   font-size: .875rem;
