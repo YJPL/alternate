@@ -11,7 +11,7 @@ header:
     caption: "Illustration credit: [alternatyves](https://alternatyves.com)" # Create captions with support for markdown urls.
 class:
   - bg-near-white
-last_modified_at: "2026-12-22"
+last_modified_at: 2026-12-22
 categories:
  - technical
 tags:
