@@ -4,7 +4,6 @@ title: Post title with hero image and CTA
 subtitle: Adding subtitles couldn't be easier
 date: 2017-05-15 16:20:50 +0100
 author: author
-
 header:
     layout: hero
     image: "/img/Apple-Pages-Japanese-Anime-Storyboard-Template-1.85x1-on-A4-vertical_00.jpg"
